@@ -1,0 +1,71 @@
+/* DO NOT DELETE THE body DECLARATION BELOW, BUT YOU MAY EDIT IT */
+
+body {
+    padding-top: 56px; /* Adjust based on your navbar height - this prevents the header from hiding behind the nav bar */
+}
+
+/* ADD YOUR CUSTOM CSS BELOW */
+
+body {
+  font-family: 'Playfair Display', serif;
+  background-color: #F8F8F5;
+  color: #2E2E2E;
+}
+
+.navbar {
+  background-color: #BEC5A4 !important;
+}
+
+#home {
+  background: linear-gradient(to bottom right, #F8F8F5, #EEF1E6);
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+}
+
+.btn-success {
+  background-color: #BEC5A4;
+  border-color: #BEC5A4;
+  color: #2E2E2E;
+}
+
+.btn-success:hover {
+  background-color: #AEB596;
+  border-color: #AEB596;
+  color: #2E2E2E;
+}
+
+.btn-outline-success {
+  border-color: #BEC5A4;
+  color: #2E2E2E;
+}
+
+.btn-outline-success:hover {
+  background-color: #BEC5A4;
+  border-color: #BEC5A4;
+  color: #2E2E2E;
+}
+
+.card {
+  border: none;
+  border-radius: 16px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* ICONS */
+.bi {
+  color: #BEC5A4;
+}
+
+/* FOOTER */
+footer {
+  background-color: #BEC5A4;
+  color: #2E2E2E;
+}
